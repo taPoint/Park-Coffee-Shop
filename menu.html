@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Меню — Кофе в парке</title>
+    <link rel="stylesheet" href="css/index_styles/style.css" />
+    <link rel="stylesheet" href="css/menu_styles/header.css" />
+    <link rel="stylesheet" href="css/menu_styles/menu-sections.css" />
+    <link rel="stylesheet" href="css/menu_styles/menu-item.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body class="menu">
+    <header class="menu-header">
+      <div class="menu-header__container">
+        <!-- Лого с SVG -->
+        <a href="/" class="menu-header__logo" aria-label="На главную">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path
+              d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+            />
+            <path d="M6 2v2" />
+          </svg>
+          Кофе в парке
+        </a>
+
+        <!-- Навигация -->
+        <nav class="menu-header__nav" aria-label="Разделы меню">
+          <ul class="menu-header__list">
+            <li class="menu-header__item">
+              <a class="menu-header__link" href="#coffee">Кофе</a>
+            </li>
+            <li class="menu-header__item">
+              <a class="menu-header__link" href="#hot">Чай и горячие</a>
+            </li>
+            <li class="menu-header__item">
+              <a class="menu-header__link" href="#refresh">Освежающие</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Кнопки справа -->
+        <div class="menu-header__buttons">
+          <a href="index.html" class="menu-header__button">На главную</a>
+          <a href="#order" class="menu-header__button">Заказать</a>
+        </div>
+
+        <!-- Бургер для мобильной версии -->
+        <button class="menu-header__burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="menu__content" id="content">
+      <!-- Раздел: Кофе -->
+      <section
+        class="menu-section menu-section--coffee"
+        id="coffee"
+        aria-labelledby="coffee-title"
+      >
+        <header class="menu-section__header">
+          <h2 class="menu-section__title" id="coffee-title">Кофе</h2>
+          <p class="menu-section__subtitle">
+            Классика и авторские варианты на эспрессо.
+          </p>
+        </header>
+
+        <ul class="menu-list">
+          <li class="menu-item menu-item--popular">
+            <div class="menu-item__img">
+              <img
+                src="https://i.pinimg.com/736x/4f/50/05/4f500596b47da8ec74b37e1ec1e09d35.jpg"
+                alt="Капучино"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Капучино</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">250 мл</span>
+                <span class="menu-item__price">190 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Эспрессо, молоко, шёлковистая молочная пенка.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">молочный</li>
+              <li class="menu-item__tag">классика</li>
+            </ul>
+          </li>
+
+          <li class="menu-item menu-item--new">
+            <div class="menu-item__img">
+              <img
+                src="https://avatars.mds.yandex.net/get-shedevrum/9725564/img_ee743cbd2efa11ef9f3d0272250bcc9d/orig"
+                alt="Флэт уайт"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Флэт уайт</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">200 мл</span>
+                <span class="menu-item__price">210 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Двойной эспрессо и тонкая микропенка для яркого вкуса.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">насыщенный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://cdn.ananasposter.ru/image/cache/catalog/poster/pos23/31/71094-1000x830.jpg"
+                alt="Латте"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Латте</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">300 мл</span>
+                <span class="menu-item__price">220 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Мягкий вкус эспрессо с большим количеством молока.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">нежный</li>
+              <li class="menu-item__tag">молочный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://avatars.mds.yandex.net/get-eda/3813301/f0f5fca23a4877ff5c156f07466e6e9f/1200x1200nocrop"
+                alt="Американо"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Американо</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">250 мл</span>
+                <span class="menu-item__price">160 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Эспрессо, разбавленный горячей водой — лёгкий и мягкий вкус.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">классика</li>
+              <li class="menu-item__tag">лёгкий</li>
+            </ul>
+          </li>
+
+          <li class="menu-item menu-item--popular">
+            <div class="menu-item__img">
+              <img
+                src="https://pierres.com/wp-content/uploads/Irish-Cream-and-Pierres-Ice-Cream.jpg"
+                alt="Моккачино"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Моккачино</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">280 мл</span>
+                <span class="menu-item__price">240 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Кофе, шоколад и молоко — десертный напиток с нежной пенкой.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">шоколадный</li>
+              <li class="menu-item__tag">десерт</li>
+            </ul>
+          </li>
+
+          <li class="menu-item menu-item--new">
+            <div class="menu-item__img">
+              <img
+                src="https://static.insales-cdn.com/files/1/5283/15750307/original/479a37d472d35f4390a9c80c98faf98d.jpg"
+                alt="Раф кофе"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Раф кофе</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">300 мл</span>
+                <span class="menu-item__price">260 ₽</span>
+              </div>
+            </div>
+
+            <p class="menu-item__desc">
+              Эспрессо со сливками, ванильным сахаром и лёгкой сладостью.
+            </p>
+
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">авторский</li>
+              <li class="menu-item__tag">сливочный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://scdn.chibbis.ru/live/products/b062b3c943a03b4135049df0f0a1caeb.jpeg"
+                alt="Эспрессо"
+              />
+            </div>
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Эспрессо</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">60 мл</span>
+                <span class="menu-item__price">130 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Классический крепкий кофе для тех, кто ценит чистый вкус.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">сильный</li>
+              <li class="menu-item__tag">классика</li>
+            </ul>
+          </li>
+
+          <li class="menu-item menu-item--popular">
+            <div class="menu-item__img">
+              <img
+                src="https://sun9-10.userapi.com/impg/TNCbInEbH_pnJl7ig2lMAc9bUCjqY6INw_1gjw/NK-AMm6Wd4E.jpg?size=961x636&quality=95&sign=65ebd64511b9a05f85f7526f410d0dc1&type=album"
+                alt="Кортадо"
+              />
+            </div>
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Кортадо</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">150 мл</span>
+                <span class="menu-item__price">200 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Баланс двойного эспрессо и тёплого молока с минимальной пенкой.
+              Для тех, кто любит чувствовать кофе.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">сбалансированный</li>
+              <li class="menu-item__tag">испанский</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Раздел: Чай и горячие напитки -->
+      <section
+        class="menu-section menu-section--hot"
+        id="hot"
+        aria-labelledby="hot-title"
+      >
+        <header class="menu-section__header">
+          <h2 class="menu-section__title" id="hot-title">
+            Чай и горячие напитки
+          </h2>
+          <p class="menu-section__subtitle">
+            Тёплые классические чаи и согревающие композиции.
+          </p>
+        </header>
+
+        <ul class="menu-list">
+          <li class="menu-item">
+            <!-- Фото напитка -->
+            <div class="menu-item__img">
+              <img
+                src="https://edaprof.ru/image/catalog/ingredienti/chai/tea3.JPG"
+                alt="Чай чёрный цейлон"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Чай чёрный цейлон</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">350 мл</span>
+                <span class="menu-item__price">140 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Крепкий и ароматный, подаётся с лимоном по желанию.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">классика</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <!-- Фото напитка -->
+            <div class="menu-item__img">
+              <img
+                src="https://cs2.livemaster.ru/storage/2a/2d/0ed863c15b3f90c62e258900e0mw--materialy-dlya-tvorchestva-candlesceince-aromaticheskoe-maslo.jpg"
+                alt="Имбирный раф"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Имбирный раф</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">300 мл</span>
+                <span class="menu-item__price">230 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Эспрессо, сливки, ваниль и свежий имбирь — мягкое тепло и
+              сладость.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">сладкий</li>
+              <li class="menu-item__tag">пряный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item menu-item--new">
+            <div class="menu-item__img">
+              <img
+                src="https://makhachkala.dimpoisk.ru/images/catalog/products/237432/6d5960f4ae0eedc4a4f9ff74da6eedc7.jpeg"
+                alt="Облепиховый чай"
+              />
+            </div>
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Облепиховый чай</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">400 мл</span>
+                <span class="menu-item__price">250 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Яркий витаминный напиток с облепихой, апельсином и мёдом.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">фруктовый</li>
+              <li class="menu-item__tag">полезный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://stihi.ru/pics/2024/05/02/241.jpg"
+                alt="Какао с маршмеллоу"
+              />
+            </div>
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Какао с маршмеллоу</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">300 мл</span>
+                <span class="menu-item__price">210 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Горячее какао с молоком и тающими маршмеллоу сверху.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">шоколадный</li>
+              <li class="menu-item__tag">десерт</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Раздел: Освежающие напитки -->
+      <section
+        class="menu-section menu-section--refresh"
+        id="refresh"
+        aria-labelledby="refresh-title"
+      >
+        <header class="menu-section__header">
+          <h2 class="menu-section__title" id="refresh-title">
+            Освежающие напитки
+          </h2>
+          <p class="menu-section__subtitle">
+            Холодные миксы, лимонады и айс-варианты.
+          </p>
+        </header>
+
+        <ul class="menu-list">
+          <li class="menu-item">
+            <!-- Фото напитка -->
+            <div class="menu-item__img">
+              <img
+                src="https://avatars.dzeninfra.ru/get-zen_doc/5233951/pub_63a0042ee7d73448b9e1f2a9_63a005ae9a37e81d50ec801e/scale_1200"
+                alt="Айс латте"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Айс латте</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">400 мл</span>
+                <span class="menu-item__price">220 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Охлаждённое молоко, лёд и эспрессо — мягко и бодряще.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">холодный</li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://new.lyubimiigorod.ru/images/catalog/65bddf5a1a173.jpg"
+                alt="Лимонад «Манго-маракуйя»"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Лимонад «Манго-маракуйя»</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">450 мл</span>
+                <span class="menu-item__price">240 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Пюре манго и маракуйи, цитрусы и газированная вода.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">фруктовый</li>
+              <li class="menu-item__tag">свежий</li>
+            </ul>
+          </li>
+
+          <!-- Новый напиток -->
+          <li class="menu-item menu-item--new">
+            <div class="menu-item__img">
+              <img
+                src="https://sun9-10.userapi.com/impf/c836135/v836135006/44f8/T-VN59ZpJtY.jpg?size=1425x950&quality=96&sign=62adc824ad01e4522b42fb175af911d8&c_uniq_tag=8aM8vc4oHu8OYDF9Ugoi-YuomMBH00aQHnP9QsVLqsw&type=album"
+                alt="Мохито безалкогольный"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Мохито безалкогольный</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">450 мл</span>
+                <span class="menu-item__price">250 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Лайм, мята, сахарный сироп и газированная вода — классика
+              освежает.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">цитрусовый</li>
+              <li class="menu-item__tag">свежий</li>
+            </ul>
+          </li>
+
+          <!-- Новый напиток -->
+          <li class="menu-item">
+            <div class="menu-item__img">
+              <img
+                src="https://avatars.mds.yandex.net/get-mpic/5257755/img_id7236938421990028270.jpeg/orig"
+                alt="Холодный ягодный чай"
+              />
+            </div>
+
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Холодный ягодный чай</h3>
+              <div class="menu-item__meta">
+                <span class="menu-item__size">400 мл</span>
+                <span class="menu-item__price">230 ₽</span>
+              </div>
+            </div>
+            <p class="menu-item__desc">
+              Чай на основе каркаде с ягодами и лёгкой кислинкой.
+            </p>
+            <ul class="menu-item__tags">
+              <li class="menu-item__tag">ягодный</li>
+              <li class="menu-item__tag">охлаждающий</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="menu-footer" aria-label="Подвал">
+      <div class="menu-footer__container">
+        <a href="/" class="menu-footer__back">← На главную</a>
+      </div>
+    </footer>
+    <script src="js/animations.js"></script>
+  </body>
+</html>

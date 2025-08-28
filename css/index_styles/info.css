@@ -1,0 +1,192 @@
+.info {
+  background: linear-gradient(to bottom, #f5f1ec 0%, #ede9e5 100%);
+  padding: 80px 20px;
+  display: flex; /* Делаем flex-контейнер */
+  gap: 2.5rem; /* Отступ между колонками */
+  padding-inline: 12rem;
+}
+
+.info__main {
+  flex: 1; /* Занимает треть ширины */
+}
+
+.info__extra {
+  flex: 2; /* Занимает две трети */
+}
+
+.info__main,
+.info__extra {
+  gap: 18px;
+}
+
+.info__main {
+  display: flex;
+}
+
+.info__card {
+  background: #fffefd;
+  border-radius: 1rem;
+  border: solid 1px #30303032;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  display: flex;
+  min-height: 300px;
+  max-width: 280px;
+  flex-direction: column;
+  align-items: center; /* Центрируем по горизонтали */
+  text-align: center; /* Центрируем текст */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info__card:hover {
+  box-shadow: 0 10px 24px rgba(107, 79, 55, 0.25);
+}
+
+.info__card:not(.info__card--main):hover {
+  transform: translateY(-3px);
+}
+
+.info__card--main {
+  justify-content: space-between;
+  min-width: 620px;
+}
+
+.info__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #e8ddd3; /* кофейный фон иконки */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.info__icon svg {
+  width: 28px; /* ← регулируй размер иконки */
+  height: 28px; /* ← регулируй размер иконки */
+  stroke-width: 2;
+}
+
+.info__icon svg path {
+  width: 34px;
+  height: 34px;
+  stroke-width: 2;
+}
+
+.info__btn-icon {
+  width: 16px; /* ← сделай маленькой стрелочку */
+  height: 16px;
+  stroke-width: 2;
+}
+
+.info__icon--coffee {
+  background: #e8ddd3; /* кофейный */
+  color: #8b6a50;
+}
+.info__icon--payment {
+  background: #d7f3e3; /* мятный светло-зелёный */
+  color: #3c7a54;
+}
+.info__icon--takeaway {
+  background: #f9f3e1; /* нежно-бежевый/банановый */
+  color: #c9a84d;
+}
+.info__icon--phone {
+  background: #e8ddd3; /* такой же как у первой */
+  color: #8b6a50;
+}
+
+.info__title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-top: 5px;
+  margin-bottom: 3px;
+  color: #2a1e1a;
+}
+
+.info__subtitle {
+  font-size: 1.2rem;
+  color: #5a4a40;
+  margin-top: 5px;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.info__map {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.info__map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.info__btn {
+  background: #8b4513;
+  color: #fff;
+  border-radius: 0.75rem;
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.info__btn:hover {
+  background: #5a3e2a;
+}
+
+.info__btn-icon {
+  flex-shrink: 0;
+}
+
+.info__extra .info__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* ========= АДАПТИВ ========= */
+@media (max-width: 768px) {
+  .info {
+    flex-direction: column;
+    padding-inline: 1rem; /* убираем огромные отступы на телефоне */
+  }
+
+  .info__main {
+    flex: unset;
+    justify-content: center;
+  }
+
+  .info__extra {
+    flex: unset;
+  }
+
+  .info__card {
+    width: 100%;
+    max-width: 270px; /* ограничение, чтобы они не расползались слишком */
+  }
+
+  .info__card--main {
+    min-width: auto;
+    max-width: 300px;
+    width: 100%; /* растягиваем карточку на всю ширину */
+  }
+
+  .info__extra .info__grid {
+    grid-template-columns: 1fr; /* вместо двух колонок — одна */
+    justify-items: center;
+  }
+}

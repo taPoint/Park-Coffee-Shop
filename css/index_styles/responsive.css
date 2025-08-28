@@ -1,0 +1,91 @@
+/* Для hero*/
+
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 2rem;
+    text-align: center;
+  }
+  .hero__image {
+    padding-right: 0;
+  }
+  .hero__title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 2rem;
+  }
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+  .hero__btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* секция наши напитки */
+@media (max-width: 1024px) {
+  .drinks__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .drinks__cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .atmosphere {
+    padding: 40px 10px;
+  }
+
+  .atmosphere__header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding-left: 0;
+  }
+
+  .atmosphere__title {
+    font-size: 2rem;
+  }
+
+  .atmosphere__subtitle {
+    font-size: 1rem;
+    margin-bottom: 16px;
+  }
+
+  .atmosphere__controls {
+    padding-right: 0;
+    margin-top: 10px;
+  }
+
+  .atmosphere__cards {
+    gap: 1rem;
+  }
+
+  .atmosphere__card {
+    min-width: 260px;
+    height: 360px;
+    padding: 16px;
+  }
+
+  .atmosphere__card-title {
+    font-size: 18px;
+  }
+
+  .atmosphere__card-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .atmosphere__card-btn {
+    font-size: 14px;
+    max-width: 45%;
+  }
+}

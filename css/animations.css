@@ -1,0 +1,451 @@
+/* Анимации появления для сайта Кофе в парке */
+
+/* Базовые стили для анимаций */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-in.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-in-left.animate-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-in-right.animate-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-scale {
+  opacity: 0;
+  transform: scale(0.9) translateY(20px);
+  transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-in-scale.animate-in {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Задержки для последовательного появления */
+.delay-1 {
+  transition-delay: 0.2s;
+}
+.delay-2 {
+  transition-delay: 0.4s;
+}
+.delay-3 {
+  transition-delay: 0.6s;
+}
+.delay-4 {
+  transition-delay: 0.8s;
+}
+.delay-5 {
+  transition-delay: 1s;
+}
+.delay-6 {
+  transition-delay: 1.2s;
+}
+
+/* Специальные анимации для разных секций */
+
+/* Хедер */
+.header {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: headerSlideDown 1s ease-out forwards;
+}
+
+@keyframes headerSlideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Герой секция */
+.hero__label {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease-out 0.3s forwards;
+}
+
+.hero__title {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1.2s ease-out 0.5s forwards;
+}
+
+.hero__subtitle {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: fadeInUp 1s ease-out 0.8s forwards;
+}
+
+.hero__buttons {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease-out 1.1s forwards;
+}
+
+.hero__image {
+  opacity: 0;
+  transform: scale(0.95) translateX(30px);
+  animation: fadeInScale 1.3s ease-out 0.7s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  to {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+}
+
+/* Карточки напитков */
+.drinks__card {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  transition: all 1.1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.drinks__card.animate-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.drinks__card:nth-child(1) {
+  transition-delay: 0.2s;
+}
+.drinks__card:nth-child(2) {
+  transition-delay: 0.4s;
+}
+.drinks__card:nth-child(3) {
+  transition-delay: 0.6s;
+}
+
+/* Карточки атмосферы */
+.atmosphere__card {
+  opacity: 0;
+  transform: translateY(35px) scale(0.96);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.atmosphere__card.animate-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Информационные карточки */
+.info__card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.info__card.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.info__card--main {
+  transform: translateY(40px) scale(0.98);
+  transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.info__card--main.animate-in {
+  transform: translateY(0) scale(1);
+}
+
+/* Карточки предложений */
+.offers__card {
+  opacity: 0;
+  transform: translateY(35px) rotateX(10deg);
+  transition: all 1.1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.offers__card.animate-in {
+  opacity: 1;
+  transform: translateY(0) rotateX(0deg);
+}
+
+.offers__card:nth-child(1) {
+  transition-delay: 0.1s;
+}
+.offers__card:nth-child(2) {
+  transition-delay: 0.3s;
+}
+.offers__card:nth-child(3) {
+  transition-delay: 0.5s;
+}
+
+/* Кнопки предложений */
+.offers__actions {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition-delay: 0.7s;
+}
+
+.offers__actions.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Футер */
+.footer {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.footer.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Заголовки секций */
+.drinks__title,
+.atmosphere__title,
+.offers__title {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.drinks__title.animate-in,
+.atmosphere__title.animate-in,
+.offers__title.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Подзаголовки секций */
+.drinks__subtitle,
+.atmosphere__subtitle,
+.offers__subtitle {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition-delay: 0.2s;
+}
+
+.drinks__subtitle.animate-in,
+.atmosphere__subtitle.animate-in,
+.offers__subtitle.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Респект к настройкам пользователя */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .fade-in-left,
+  .fade-in-right,
+  .fade-in-scale,
+  .drinks__card,
+  .atmosphere__card,
+  .info__card,
+  .offers__card,
+  .offers__actions,
+  .footer,
+  .drinks__title,
+  .atmosphere__title,
+  .offers__title,
+  .drinks__subtitle,
+  .atmosphere__subtitle,
+  .offers__subtitle {
+    transition: opacity 0.6s ease !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .header {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__label,
+  .hero__title,
+  .hero__subtitle,
+  .hero__buttons,
+  .hero__image {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drinks__card:hover,
+  .atmosphere__card:hover,
+  .info__card:hover,
+  .offers__card:hover {
+    transform: none !important;
+  }
+}
+/* Анимации для страницы меню */
+
+/* Хедер меню */
+.menu-header {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: headerSlideDown 1s ease-out forwards;
+}
+
+/* Секции меню */
+.menu-section__title {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-section__title.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.menu-section__subtitle {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-section__subtitle.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Элементы меню (карточки напитков) */
+.menu-item {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  transition: all 1.1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-item.animate-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Специальные эффекты для популярных и новых элементов */
+.menu-item--popular {
+  transform: translateY(40px) scale(0.95) rotateX(5deg);
+  transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-item--popular.animate-in {
+  transform: translateY(0) scale(1) rotateX(0deg);
+  animation: popularItemGlow 1.5s ease-out;
+}
+
+.menu-item--new {
+  transform: translateY(40px) scale(0.95) rotateY(5deg);
+  transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-item--new.animate-in {
+  transform: translateY(0) scale(1) rotateY(0deg);
+  animation: newItemShine 1.5s ease-out;
+}
+
+@keyframes popularItemGlow {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95) rotateX(5deg);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translateY(10px) scale(0.98) rotateX(2deg);
+    box-shadow: 0 10px 30px rgba(255, 193, 7, 0.2);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotateX(0deg);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+  }
+}
+
+@keyframes newItemShine {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95) rotateY(5deg);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translateY(10px) scale(0.98) rotateY(2deg);
+    box-shadow: 0 10px 30px rgba(40, 167, 69, 0.2);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotateY(0deg);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.1);
+  }
+}
+
+/* Футер меню */
+.menu-footer {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.menu-footer.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Респект к настройкам пользователя для страницы меню */
+@media (prefers-reduced-motion: reduce) {
+  .menu-header {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .menu-section__title,
+  .menu-section__subtitle,
+  .menu-item,
+  .menu-footer {
+    transition: opacity 0.6s ease !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .menu-section__title.animate-in,
+  .menu-section__subtitle.animate-in,
+  .menu-item.animate-in,
+  .menu-footer.animate-in {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .menu-item:hover {
+    transform: none !important;
+  }
+}

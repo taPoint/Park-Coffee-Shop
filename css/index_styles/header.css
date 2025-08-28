@@ -1,0 +1,178 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  background: transparent;
+}
+
+/* основной контейнер по центру */
+.header__container {
+  display: flex;
+  justify-content: center; /* всё меню в центре */
+  align-items: center;
+  padding: 1rem 2rem;
+  border: 1px solid #0000000f;
+  background: #fffdfb;
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  max-width: 700px; /* не растягивается на весь экран */
+  width: 100%;
+}
+
+/* список в одну линию */
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* логотип как первый пункт */
+.header__logo {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #3c2f2a;
+  white-space: nowrap;
+  margin-right: 1.5rem;
+}
+
+.header__logo svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* ссылки */
+.header__link {
+  text-decoration: none;
+  color: #3c2f2a;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.header__link:hover {
+  color: #8b6a50;
+}
+
+/* кнопка "Заказать" */
+.header__item:last-child .header__link {
+  padding: 0.5rem 1rem;
+  border: 1px solid #8b4513;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.header__item:last-child .header__link:hover {
+  background: #8b4513;
+  color: #fff;
+}
+
+/* бургер */
+.header__burger {
+  z-index: 1001;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-left: auto;
+}
+
+.header__burger span {
+  height: 3px;
+  width: 100%;
+  background-color: #3c2f2a;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* мобильное меню */
+.header__mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(253, 252, 247, 0.98);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease-in-out;
+  z-index: 999;
+}
+
+.header__mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+}
+
+.header__mobile-link {
+  font-size: 1.5rem;
+  color: #3c2f2a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.header__mobile-link:hover {
+  color: #8b6a50;
+}
+
+.header__mobile-menu--active {
+  transform: translateX(0);
+}
+
+/* бургер крестиком */
+.header__burger--active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.header__burger--active span:nth-child(2) {
+  opacity: 0;
+}
+
+.header__burger--active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* мобильная адаптация */
+@media (max-width: 768px) {
+  .header__list {
+    display: none;
+  }
+
+  .header__burger {
+    display: flex;
+    margin-left: 0; /* толкаем бургер к правому краю */
+    margin-right: 0; /* и не возвращаем его влево */
+  }
+
+  .header__logo {
+    margin-left: 0; /* убираем отступ, чтобы лого было у левого края */
+    margin-right: 0;
+  }
+
+  .header__container {
+    justify-content: space-between; /* раздвигаем логотип и бургер */
+    max-width: 100%;
+    border-radius: 0;
+  }
+}

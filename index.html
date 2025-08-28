@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кофе в парке</title>
+    <link rel="stylesheet" href="css/index_styles/style.css" />
+    <link rel="stylesheet" href="css/index_styles/header.css" />
+    <link rel="stylesheet" href="css/index_styles/hero.css" />
+    <link rel="stylesheet" href="css/index_styles/drinks.css" />
+    <link rel="stylesheet" href="css/index_styles/atmosphere.css" />
+    <link rel="stylesheet" href="css/index_styles/info.css" />
+    <link rel="stylesheet" href="css/index_styles/offers.css" />
+    <link rel="stylesheet" href="css/index_styles/footer.css" />
+    <link rel="stylesheet" href="css/index_styles/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <div class="header__logo">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path
+              d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+            />
+            <path d="M6 2v2" />
+          </svg>
+          Кофе в парке
+        </div>
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="#about" class="header__link">О нас</a>
+          </li>
+          <li class="header__item">
+            <a href="#drinks" class="header__link">Напитки</a>
+          </li>
+          <li class="header__item">
+            <a href="#gallery" class="header__link">Галерея</a>
+          </li>
+          <li class="header__item">
+            <a href="#contacts" class="header__link">Контакты</a>
+          </li>
+          <li class="header__item">
+            <a href="#order" class="header__link">Заказать</a>
+          </li>
+        </ul>
+
+        <button class="header__burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="header__mobile-menu">
+        <nav class="header__mobile-nav">
+          <a href="#about" class="header__mobile-link">О нас</a>
+          <a href="#drinks" class="header__mobile-link">Напитки</a>
+          <a href="#gallery" class="header__mobile-link">Галерея</a>
+          <a href="#contacts" class="header__mobile-link">Контакты</a>
+          <a href="#order" class="header__mobile-link">Заказать</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="about" class="hero">
+      <div class="hero__content">
+        <!-- мини-кнопка над заголовком -->
+        <a href="#drinks" class="hero__label">
+          Свежий кофе каждый день
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <path d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </a>
+
+        <h1 class="hero__title">
+          Кофе <span class="hero__highlight">в парке</span>
+        </h1>
+        <p class="hero__subtitle">
+          Уютная кофейня в сердце ТРЦ ЕвроПарк. Свежеобжаренный кофе, ароматные
+          напитки и дружелюбная атмосфера ждут вас каждый день с 10:00 до 20:00
+        </p>
+        <div class="hero__buttons">
+          <a href="https://goo.gl/maps/..." target="_blank" class="hero__btn">
+            Посетить нас
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+          <a href="menu.html" class="hero__btn">
+            Смотреть напитки
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="images/hero.png" alt="Кофейня Кофе в парке" />
+      </div>
+    </section>
+
+    <section class="drinks" id="drinks">
+      <h2 class="drinks__title">Наши напитки</h2>
+      <p class="drinks__subtitle">
+        Широкий выбор свежих напитков на любой вкус
+      </p>
+
+      <div class="drinks__cards">
+        <!-- Card 1 -->
+        <!-- Card 1 -->
+        <a href="menu.html#coffee" class="drinks__card-link">
+          <div class="drinks__card">
+            <div class="drinks__card-number">01</div>
+            <h3 class="drinks__card-title">Кофе</h3>
+            <p class="drinks__card-subtitle">
+              Эспрессо, американо, капучино, латте и другие кофейные напитки из
+              свежеобжаренных зерен
+            </p>
+            <div class="drinks__card-image">
+              <img src="images/coffee.png" alt="Кофе" />
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="menu.html#hot" class="drinks__card-link">
+          <div class="drinks__card">
+            <div class="drinks__card-number">02</div>
+            <h3 class="drinks__card-title">Чай и горячие напитки</h3>
+            <p class="drinks__card-subtitle">
+              Черный, зеленый чай, горячий шоколад, какао для уютных моментов
+            </p>
+            <div class="drinks__card-image">
+              <img src="images/tea.png" alt="Чай и горячие напитки" />
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="menu.html#refresh" class="drinks__card-link">
+          <div class="drinks__card">
+            <div class="drinks__card-number">03</div>
+            <h3 class="drinks__card-title">Освежающие напитки</h3>
+            <p class="drinks__card-subtitle">
+              Смузи, молочные коктейли, лимонады для жарких дней
+            </p>
+            <div class="drinks__card-image">
+              <img src="images/refreshments.png" alt="Освежающие напитки" />
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="atmosphere" id="gallery">
+      <div class="atmosphere__header">
+        <div class="atmosphere__text">
+          <h2 class="atmosphere__title">Атмосфера в кафе</h2>
+          <p class="atmosphere__subtitle">Загляните в наш уютный мир кофе</p>
+        </div>
+        <div class="atmosphere__controls">
+          <button
+            class="atmosphere__arrow atmosphere__arrow--left"
+            aria-label="Назад"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-left-icon lucide-arrow-left"
+            >
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
+            </svg>
+          </button>
+          <button
+            class="atmosphere__arrow atmosphere__arrow--right"
+            aria-label="Вперед"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-right-icon lucide-arrow-right"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="atmosphere__cards">
+        <!-- Card 1 -->
+        <div
+          class="atmosphere__card"
+          style="background-image: url('images/interior.png')"
+        >
+          <h3 class="atmosphere__card-title">Уютный интерьер</h3>
+          <p class="atmosphere__card-subtitle">
+            Наш кафе создан для комфорта и релаксации. Теплая атмосфера,
+            стильный дизайн и удобные места ждут вас.
+          </p>
+          <a href="#" class="atmosphere__card-btn">
+            Подробнее <span class="atmosphere__card-btn-arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="atmosphere__card"
+          style="background-image: url('images/barista.png')"
+        >
+          <h3 class="atmosphere__card-title">Мастерство бариста</h3>
+          <p class="atmosphere__card-subtitle">
+            Наши опытные бариста создают идеальную чашку кофе для каждого гостя.
+            Искусство приготовления кофе в каждом движении.
+          </p>
+          <a href="#" class="atmosphere__card-btn">
+            Подробнее <span class="atmosphere__card-btn-arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="atmosphere__card"
+          style="background-image: url('images/art.png')"
+        >
+          <h3 class="atmosphere__card-title">Кофейное искусство</h3>
+          <p class="atmosphere__card-subtitle">
+            Каждая чашка — это произведение искусства. Красивая подача,
+            ароматный кофе и внимание к деталям делают наши напитки
+            незабываемыми.
+          </p>
+          <a href="#" class="atmosphere__card-btn">
+            Подробнее <span class="atmosphere__card-btn-arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="atmosphere__card"
+          style="background-image: url('images/comfort.png')"
+        >
+          <h3 class="atmosphere__card-title">Комфортные места</h3>
+          <p class="atmosphere__card-subtitle">
+            От уединенных столиков для работы до больших диванов для встреч с
+            друзьями — у нас найдется идеальное место для каждого.
+          </p>
+          <a href="#" class="atmosphere__card-btn">
+            Подробнее <span class="atmosphere__card-btn-arrow">→</span>
+          </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="atmosphere__card"
+          style="background-image: url('images/morning.png')"
+        >
+          <h3 class="atmosphere__card-title">Утренняя атмосфера</h3>
+          <p class="atmosphere__card-subtitle">
+            Начните день правильно в нашем кафе. Свежий кофе, теплая атмосфера и
+            вид на парк создают идеальное утро.
+          </p>
+          <a href="#" class="atmosphere__card-btn">
+            Подробнее <span class="atmosphere__card-btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="atmosphere__indicators">
+        <span class="atmosphere__dot active" data-index="0"></span>
+        <span class="atmosphere__dot" data-index="1"></span>
+        <span class="atmosphere__dot" data-index="2"></span>
+      </div>
+    </section>
+
+    <section id="contacts" class="info">
+      <div class="info__main">
+        <div class="info__card info__card--main">
+          <div class="info__icon info__icon--coffee">
+            <!-- svg иконка карты -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <h3 class="info__title">Где нас найти</h3>
+          <p class="info__subtitle">
+            ТРЦ ЕвроПарк, ул. Розы Люксембург, 215в, 1 этаж, Иркутск
+          </p>
+          <div class="info__map">
+            <a
+              href="https://yandex.ru/maps/?pt=104.178234,52.349150&z=16"
+              target="_blank"
+            >
+              <img
+                src="https://static-maps.yandex.ru/1.x/?ll=104.178234,52.349150&z=16&size=600,400&l=map&pt=104.178234,52.349150,pm2rdl"
+                alt="Карта расположения кофейни"
+                style="width: 100%; height: 100%; border-radius: 0.75rem"
+              />
+            </a>
+          </div>
+          <a
+            href="https://yandex.ru/maps/?pt=104.178234,52.349150&z=16&l=map"
+            target="_blank"
+            class="info__btn"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-square-arrow-out-up-right-icon lucide-square-arrow-out-up-right"
+            >
+              <path
+                d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"
+              />
+              <path d="m21 3-9 9" />
+              <path d="M15 3h6v6" />
+            </svg>
+            Проложить маршрут
+          </a>
+        </div>
+      </div>
+
+      <div class="info__extra">
+        <div class="info__grid">
+          <!-- Card 1 -->
+          <div class="info__card">
+            <div class="info__icon info__icon--coffee">
+              <!-- часы -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6l4 2" />
+              </svg>
+            </div>
+            <h3 class="info__title">Режим<br />работы</h3>
+            <p class="info__subtitle">Ежедневно:<br />10:00 – 20:00</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="info__card">
+            <div class="info__icon info__icon--payment">
+              <!-- оплата -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect x="2" y="5" width="20" height="14" rx="2" ry="2" />
+                <line x1="2" y1="10" x2="22" y2="10" />
+              </svg>
+            </div>
+            <h3 class="info__title">Способы оплаты</h3>
+            <p class="info__subtitle">Карты, наличные,<br />QR-код</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="info__card">
+            <div class="info__icon info__icon--takeaway">
+              <!-- стакан/кофе -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-coffee-icon lucide-coffee"
+              >
+                <path d="M10 2v2" />
+                <path d="M14 2v2" />
+                <path
+                  d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+                />
+                <path d="M6 2v2" />
+              </svg>
+            </div>
+            <h3 class="info__title">Напитки на вынос</h3>
+            <p class="info__subtitle">Все напитки<br />доступны с собой</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="info__card">
+            <div class="info__icon info__icon--phone">
+              <!-- телефон -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-phone-icon lucide-phone"
+              >
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                />
+              </svg>
+            </div>
+            <h3 class="info__title">Связь с нами</h3>
+            <p class="info__subtitle">+7 908 755-99-22<br />Социальные сети</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers">
+      <h2 class="offers__title">Специальные предложения</h2>
+      <p class="offers__subtitle">Не пропустите наши выгодные акции!</p>
+
+      <div class="offers__list">
+        <!-- Card 1: желтая -->
+        <div class="offers__card offers__card--yellow">
+          <div class="offers__icon icon-clock"></div>
+          <h3 class="offers__card-title">Счастливые часы</h3>
+          <p class="offers__card-text">15:00–17:00 — скидка 15% на кофе</p>
+          <div class="offers__badge">Экономьте до 50₽ на каждом кофе</div>
+        </div>
+
+        <!-- Card 2: коричневая -->
+        <div class="offers__card offers__card--brown">
+          <div class="offers__icon icon-card"></div>
+          <h3 class="offers__card-title">Карта лояльности</h3>
+          <p class="offers__card-text">
+            Каждый 7-й кофе в подарок по карте лояльности
+          </p>
+          <div class="offers__badge">Получите карту бесплатно</div>
+        </div>
+
+        <!-- Card 3: зеленая -->
+        <div class="offers__card offers__card--green">
+          <div class="offers__icon icon-combo"></div>
+          <h3 class="offers__card-title">Комбо предложение</h3>
+          <p class="offers__card-text">Кофе + десерт со скидкой 20%</p>
+          <div class="offers__badge">Идеальное сочетание</div>
+        </div>
+      </div>
+
+      <div class="offers__actions">
+        <a href="#more" class="offers__btn offers__btn--dark">Узнать больше</a>
+        <a href="#order" class="offers__btn offers__btn--light"
+          >Заказать сейчас</a
+        >
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <!-- Column 1 -->
+        <div class="footer__col footer__col--wide">
+          <h3 class="footer__title">Кофе в парке</h3>
+          <p class="footer__text">
+            Подписаться на уведомления о новых напитках и специальных
+            предложениях
+          </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer__col">
+          <h3 class="footer__title">Меню</h3>
+          <ul class="footer__list">
+            <li><a href="#about" class="footer__link">О нас</a></li>
+            <li><a href="#drinks" class="footer__link">Напитки</a></li>
+            <li><a href="#gallery" class="footer__link">Галерея</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer__col">
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li
+              class="footer__item"
+              data-tooltip="ТРЦ ЕвроПарк, ул. Розы Люксембург, 215в, 1 этаж, Иркутск"
+            >
+              Адрес
+            </li>
+            <li class="footer__item" data-tooltip="+7 908 755-99-22">
+              Телефон
+            </li>
+            <li class="footer__item" data-tooltip="example@gmail.com">Email</li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer__col">
+          <h3 class="footer__title">Социальные сети</h3>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">Instagram</a></li>
+            <li><a href="#" class="footer__link">VK</a></li>
+            <li><a href="#" class="footer__link">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          © 2025 Кофе в парке. Все права защищены.
+        </p>
+        <div class="footer__social-icons">
+          <!-- Instagram -->
+          <a href="#" class="footer__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect
+                x="2"
+                y="2"
+                width="20"
+                height="20"
+                rx="5"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="5"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <circle cx="17" cy="7" r="1.5" fill="currentColor" />
+            </svg>
+          </a>
+
+          <!-- VK -->
+          <a href="#" class="footer__icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M21.579 6.855c.14-.465 0-.806-.662-.806h-2.193c-.558 0-.813.295-.953.619c0 0-1.115 2.719-2.695 4.482c-.51.513-.743.675-1.021.675c-.139 0-.341-.162-.341-.627V6.855c0-.558-.161-.806-.626-.806H9.642c-.348 0-.558.258-.558.504c0 .528.79.65.871 2.138v3.228c0 .707-.127.836-.407.836c-.743 0-2.551-2.729-3.624-5.853c-.209-.607-.42-.852-.98-.852H2.752c-.627 0-.752.295-.752.619c0 .582.743 3.462 3.461 7.271c1.812 2.601 4.363 4.011 6.687 4.011c1.393 0 1.565-.313 1.565-.853v-1.966c0-.626.133-.752.574-.752c.324 0 .882.164 2.183 1.417c1.486 1.486 1.732 2.153 2.567 2.153h2.192c.626 0 .939-.313.759-.931c-.197-.615-.907-1.51-1.849-2.569c-.512-.604-1.277-1.254-1.51-1.579c-.325-.419-.231-.604 0-.976c.001.001 2.672-3.761 2.95-5.04"
+              />
+            </svg>
+          </a>
+
+          <!-- Telegram -->
+          <a href="#" class="footer__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M21 5L2 12.5L9 14M21 5L15 21L9 14M21 5L9 14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <p>
+          ИП Иванов И.И., ИНН: 123456789012 <br />
+          Лицензия на розничную торговлю № 12345
+        </p>
+      </div>
+    </footer>
+    <script src="js/animations.js"></script>
+    <script src="js/burger-menu.js"></script>
+  </body>
+</html>

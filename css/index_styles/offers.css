@@ -1,0 +1,267 @@
+.offers {
+  background-color: #f4ece5;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.offers__title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #3c2f2a;
+  margin-bottom: 12px;
+}
+
+.offers__subtitle {
+  font-size: 1.25rem;
+  color: #7a6a5c;
+  margin-bottom: 48px;
+}
+
+.offers__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.offers__card {
+  background: #fcf9f4;
+  border-radius: 1rem;
+  border: 1px solid #5542333c;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  justify-content: space-between; /* Равномерное распределение пространства */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offers__card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(107, 79, 55, 0.25);
+}
+
+/* НОВЫЕ СТИЛИ ДЛЯ ИКОНОК */
+.offers__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Фон для иконок через псевдоэлемент */
+.offers__icon::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--icon-bg-color, black);
+}
+
+/* Иконки через mask */
+.offers__icon::after {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  background-color: var(--icon-color, #3c2f2a); /* темный цвет по умолчанию */
+  mask-size: contain;
+  mask-position: center;
+  mask-repeat: no-repeat;
+}
+
+/* Иконка часов */
+.icon-clock::after {
+  mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWNsb2NrLWljb24gbHVjaWRlLWNsb2NrIj48cGF0aCBkPSJNMTIgNnY2bDQgMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PC9zdmc+");
+}
+
+/* Иконка карты */
+.icon-card::after {
+  mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWdpZnQtaWNvbiBsdWNpZGUtZ2lmdCI+PHJlY3QgeD0iMyIgeT0iOCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQiIHJ4PSIxIi8+PHBhdGggZD0iTTEyIDh2MTMiLz48cGF0aCBkPSJNMTkgMTJ2N2EyIDIgMCAwIDEtMiAySDdhMiAyIDAgMCAxLTItMnYtNyIvPjxwYXRoIGQ9Ik03LjUgOGEyLjUgMi41IDAgMCAxIDAtNUE0LjggOCAwIDAgMSAxMiA4YTQuOCA4IDAgMCAxIDQuNS01IDIuNSAyLjUgMCAwIDEgMCA1Ii8+PC9zdmc+");
+}
+
+/* Иконка комбо */
+.icon-combo::after {
+  mask-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXBlcmNlbnQtaWNvbiBsdWNpZGUtcGVyY2VudCI+PGxpbmUgeDE9IjE5IiB4Mj0iNSIgeTE9IjUiIHkyPSIxOSIvPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjYuNSIgcj0iMi41Ii8+PGNpcmNsZSBjeD0iMTcuNSIgY3k9IjE3LjUiIHI9IjIuNSIvPjwvc3ZnPg==");
+}
+
+/* Цвета фона для разных карточек */
+.offers__card--yellow .offers__icon::before {
+  --icon-bg-color: #fbe8a6;
+  --icon-color: #d4bb6a; /* темно-желтый */
+}
+
+.offers__card--brown .offers__icon::before {
+  --icon-bg-color: #8b6a505c;
+  --icon-color: #8b6a50; /* темно-коричневый */
+}
+
+.offers__card--green .offers__icon::before {
+  --icon-bg-color: #a3c39d;
+  --icon-color: #6f8c69; /* темно-зеленый */
+}
+
+/* Остальные стили остаются прежними */
+.offers__card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3c2f2a;
+  margin: 0;
+}
+
+.offers__card-text {
+  font-size: 1.2rem;
+  margin: 0;
+  text-align: left;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  color: #5a4a40;
+}
+
+.offers__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  padding: 1rem 1rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: auto; /* Прижимает badge к низу карточки */
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid transparent;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 100%;
+  }
+}
+
+.offers__badge:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.offers__badge:hover::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+/* Минималистичный стиль для badge */
+.offers__card--yellow .offers__badge {
+  background-color: #d4bb6a28;
+  color: #cfb255;
+  border-color: #fbe8a6;
+  box-shadow: 0 2px 8px rgba(251, 232, 166, 0.3);
+}
+
+.offers__card--brown .offers__badge {
+  background-color: #8b6a5024;
+  color: #8b6a50;
+  border-color: #8b6a50;
+  box-shadow: 0 2px 8px rgba(107, 79, 55, 0.2);
+}
+
+.offers__card--green .offers__badge {
+  background-color: #99d28d80;
+  color: #7b9b75;
+  border-color: #a3c39d;
+  box-shadow: 0 2px 8px rgba(163, 195, 157, 0.3);
+}
+
+/* Эффект заполнения цветом при hover */
+.offers__card--yellow .offers__badge:hover {
+  background-color: #fbe8a6;
+  color: #3c2f2a;
+}
+
+.offers__card--brown .offers__badge:hover {
+  background-color: #8b6a50;
+  color: #fff;
+}
+
+.offers__card--green .offers__badge:hover {
+  background-color: #a3c39d;
+  color: #fff;
+}
+
+.offers__actions {
+  margin-top: 48px;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.offers__btn {
+  padding: 0.6rem 1.6rem;
+  border-radius: 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid transparent;
+}
+
+.offers__btn--dark {
+  background-color: #6b4f37;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(107, 79, 55, 0.25);
+}
+
+.offers__btn--light {
+  background-color: #fbe8a6;
+  color: #3c2f2a;
+  box-shadow: 0 4px 12px rgba(251, 232, 166, 0.3);
+}
+
+.offers__btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.offers__btn--dark:hover {
+  background-color: #5a3e2d;
+}
+
+.offers__btn--light:hover {
+  background-color: #f6da7d;
+}
+
+@media (max-width: 768px) {
+  .offers__badge {
+    align-self: center;
+  }
+
+  .offers__actions {
+    flex-direction: column; /* Меняем направление на колонку */
+    align-items: center; /* Центрируем кнопки */
+    gap: 1rem; /* Отступ между кнопками */
+  }
+
+  .offers__btn {
+    width: 100%; /* Кнопки занимают всю ширину */
+    max-width: 230px; /* Но не шире карточек */
+    text-align: center;
+  }
+}

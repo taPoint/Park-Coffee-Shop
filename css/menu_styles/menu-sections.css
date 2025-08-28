@@ -1,0 +1,75 @@
+/* общие стили для заголовков секций */
+
+.menu-section__title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #3c2f2a;
+  margin-bottom: 0.5rem;
+}
+
+.menu-section__subtitle {
+  font-size: 1.2rem;
+  color: #8b6a50;
+  max-width: 30rem;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.menu-section__header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* стили для секций */
+
+.menu-section--coffee {
+  padding: 6rem 1rem;
+  padding-top: 1rem;
+  background: #f9f5f1;
+  font-family: "Inter", sans-serif;
+}
+
+/* Адаптив */
+@media (max-width: 480px) {
+  .menu-section__title {
+    margin-top: 2rem;
+    font-size: 2.4rem;
+  }
+  .menu-section__subtitle {
+    font-size: 1.15rem;
+    max-width: 90%;
+  }
+
+  .menu-section__header {
+    margin-bottom: 1.3rem;
+  }
+}
+
+/* Секция горячих напитков - легкий теплый оттенок */
+.menu-section--hot {
+  padding: 6rem 1rem;
+  padding-top: 1rem;
+  background: #fffaf5; /* Очень светлый бежевый с теплым подтоном */
+  font-family: "Inter", sans-serif;
+}
+
+/* Секция освежающих напитков - легкий холодный оттенок */
+.menu-section--refresh {
+  padding: 6rem 1rem;
+  padding-top: 1rem;
+  background: #fafcff; /* Очень светлый голубоватый оттенок */
+  font-family: "Inter", sans-serif;
+}
+
+/* Адаптивность (дублируем из кофейной секции) */
+@media (max-width: 480px) {
+  .menu-section--hot,
+  .menu-section--refresh {
+    padding: 4rem 1rem;
+    padding-top: 1rem;
+  }
+
+  .menu-section__subtitle {
+    margin-bottom: 3rem;
+  }
+}

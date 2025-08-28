@@ -1,0 +1,168 @@
+/* ========= HERO ========= */
+.hero {
+  display: flex;
+  background-color: #fdfcf9;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 6rem;
+}
+
+.hero__content {
+  flex: 1;
+  margin-right: 5rem;
+}
+
+.hero__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #8b4513; /* тёплый кофейный */
+  color: #fff;
+  padding: 0.1rem 1rem 0.1rem 0.8rem; /* минимальные сверху/снизу, длинная справа */
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero__label svg {
+  transition: transform 0.3s ease;
+}
+
+.hero__label:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.hero__title {
+  font-size: 5.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-top: 0;
+  color: var(--color-heading);
+}
+
+.hero__subtitle {
+  font-size: 1.35rem;
+  color: var(--color-subtitle);
+  margin-bottom: 2rem;
+  max-width: 32rem;
+}
+
+.hero__buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero__btn {
+  padding: 0.5rem 1.8rem;
+  border-radius: 1.4rem;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero__btn {
+  transition: all 0.3s ease; /* единый переход */
+}
+
+.hero__highlight {
+  color: #8b4513; /* тёмно-кофейный оттенок */
+}
+
+.hero__btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.hero__btn:hover svg {
+  transform: translate(2px, -2px);
+  transition: transform 0.3s ease;
+}
+
+.hero__btn:first-child {
+  background: #8b4513;
+  color: var(--color-white);
+}
+
+.hero__btn:first-child:hover {
+  background: oklch(0.28 0.1 25); /* чуть светлее, но насыщенно */
+}
+
+.hero__btn:last-child {
+  background: #fffef7;
+  color: var(--color-heading);
+  border: 1px solid oklch(0.25 0.08 25); /* под цвет тёмной кнопки */
+}
+
+.hero__btn:last-child:hover {
+  background: #fffffb;
+  color: var(--color-heading);
+}
+
+.hero__btn:last-child svg {
+  transition: transform 0.3s ease;
+}
+
+.hero__btn:last-child:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.hero__image {
+  padding-right: 7rem;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__image img {
+  width: 100%;
+  max-width: 600px;
+  object-fit: cover;
+  border-radius: 2rem;
+  transition: box-shadow 0.4s ease, filter 0.4s ease;
+}
+
+.hero__image img:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+  filter: brightness(1.05);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column; /* складываем в колонку */
+    align-items: center; /* выравниваем всё по центру */
+    text-align: center; /* текст тоже по центру */
+    padding: 2rem 1.5rem; /* компактнее отступы */
+    gap: 2rem; /* расстояние между блоками */
+  }
+
+  .hero__content {
+    margin-right: 0; /* убираем сдвиг вправо */
+  }
+
+  .hero__subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__buttons {
+    justify-content: center; /* кнопки в центре */
+    flex-wrap: wrap; /* разрешаем перенос, если не влезают */
+  }
+
+  .hero__image {
+    padding-right: 0; /* убираем правый паддинг */
+  }
+
+  .hero__image img {
+    max-width: 100%; /* не вылезает за экран */
+  }
+}

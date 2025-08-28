@@ -1,0 +1,223 @@
+.atmosphere {
+  overflow-x: hidden;
+}
+
+.atmosphere {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #f7f2eb 0%, #f6f3ef 100%);
+  color: #2a1e1a; /* убираем белый текст по умолчанию */
+  transition: background 0.6s ease; /* плавные смены, если фон будет меняться */
+}
+
+.atmosphere__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  padding-left: 8rem;
+}
+
+.atmosphere__title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2a1e1a; /* кофейный заголовок */
+  margin-bottom: 8px;
+}
+
+.atmosphere__subtitle {
+  font-size: 1.3rem;
+  color: #7a6a5c; /* мягкий серо-кофейный */
+  margin-top: 0;
+}
+
+.atmosphere__controls {
+  display: flex;
+  padding-right: 4rem;
+  gap: 12px;
+}
+
+.atmosphere__arrow {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.atmosphere__arrow:hover {
+  background-color: #ddd; /* подсветка области */
+}
+
+.atmosphere__arrow svg path {
+  stroke: #333;
+  stroke-width: 3; /* толще стрелка */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 0.3s ease;
+}
+
+.atmosphere__arrow:hover svg path {
+  stroke: #c49a6c; /* кофейный оттенок */
+}
+
+/* Галерея */
+.atmosphere__cards {
+  display: flex;
+  overflow-x: auto;
+  max-width: 100%;
+  gap: 1.5rem;
+  scroll-behavior: smooth;
+}
+
+.atmosphere__card {
+  min-width: 280px;
+  max-width: 90vw;
+  height: 420px;
+  border-radius: 1rem;
+  background-size: cover;
+  background-position: center;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.atmosphere__card:hover {
+  transform: translateY(-2px); /* лёгкое поднятие */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* чуть сильнее тень */
+}
+
+.atmosphere__card:hover::before {
+  background: rgba(102, 86, 55, 0.564); /* тёплый коричневатый фильтр */
+  transition: background 0.4s ease;
+}
+
+/* затемнение фото */
+.atmosphere__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(97, 80, 62, 0.271); /* теплый кофейный оттенок */
+  transition: background 0.3s ease;
+}
+
+.atmosphere__card h3,
+.atmosphere__card p,
+.atmosphere__card a {
+  position: relative;
+  z-index: 1;
+}
+
+/* Текст */
+.atmosphere__card-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.atmosphere__card-subtitle {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Кнопка */
+.atmosphere__card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #fff;
+  border-radius: 1.3rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  max-width: 33%;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.atmosphere__card-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+.atmosphere__card-btn-arrow {
+  display: inline-block;
+  font-weight: bold; /* чуть потолще */
+  transition: transform 0.3s ease;
+}
+
+.atmosphere__card-btn:hover .atmosphere__card-btn-arrow {
+  transform: translateX(4px); /* лёгкий сдвиг вправо при hover */
+}
+
+/* убираем уродливый скролл */
+.atmosphere__cards::-webkit-scrollbar {
+  display: none;
+}
+.atmosphere__cards {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* индикаторы */
+.atmosphere__indicators {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.atmosphere__dot {
+  display: block;
+  width: 24px;
+  height: 4px;
+  border-radius: 2px;
+  background: #aaa;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.atmosphere__dot.active {
+  width: 40px;
+  background: #333;
+}
+
+.atmosphere__dot.active {
+  width: 40px;
+  background: #333;
+}
+
+/* Hover на карточках без подъёма */
+.atmosphere__card:hover::before {
+  background: rgba(120, 80, 40, 0.45);
+  transition: background 0.4s ease;
+}
+
+/* Тёплое затепление */
+.atmosphere__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(97, 80, 62, 0.271);
+  transition: background 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .atmosphere__header {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

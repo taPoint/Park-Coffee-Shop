@@ -1,0 +1,190 @@
+/* ========= FOOTER ========= */
+.footer {
+  background-color: #2a1e1a; /* тёмный кофейный фон */
+  color: #f5f3f1;
+  padding: 60px 20px 30px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Верхняя часть: 4 колонки */
+.footer__top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr; /* первая колонка шире */
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto 40px;
+}
+
+.footer__col--wide {
+  max-width: 420px;
+}
+
+.footer__title {
+  font-size: 1.2rem;
+  font-weight: 700; /* жирный заголовок */
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.footer__text {
+  font-size: 0.95rem;
+  color: #ddd2ca;
+}
+
+/* Списки */
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__list li {
+  margin-bottom: 8px;
+}
+
+.footer__link {
+  color: #ddd2ca;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer__link:hover {
+  color: #fbe8a6; /* жёлтый при наведении */
+}
+
+.footer__item {
+  color: #ddd2ca;
+}
+
+/* Нижняя часть: копирайт + иконки */
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer__copyright {
+  font-size: 0.9rem;
+  color: #c7bab0;
+}
+
+.footer__social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ddd2ca;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.footer__icon svg {
+  stroke: #fff;
+  width: 20px;
+  height: 20px;
+}
+
+.footer__icon:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fbe8a6;
+  transform: scale(1.1);
+}
+
+/* Юридический блок */
+.footer__legal {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #a7998f;
+  line-height: 1.4;
+}
+
+/* Базовый стиль элемента */
+.footer__item {
+  position: relative;
+  cursor: pointer;
+  color: #ddd2ca;
+  transition: color 0.3s ease;
+}
+
+.footer__item:hover {
+  color: #fbe8a6; /* делаем текст темно-кофейным при наведении */
+}
+
+/* Тултип */
+.footer__item[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 120%; /* выше элемента */
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(43, 29, 21, 0.9); /* полупрозрачный кофейный фон */
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 10;
+}
+
+/* Маленькая стрелочка */
+.footer__item[data-tooltip]::before {
+  content: "";
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: rgba(43, 29, 21, 0.9) transparent transparent transparent;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 10;
+}
+
+/* Появление тултипа при ховере */
+.footer__item:hover::after,
+.footer__item:hover::before {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-2px);
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .footer__social-icons {
+    justify-content: center;
+  }
+}
